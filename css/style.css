@@ -393,3 +393,8 @@ textarea:focus-visible {
     border-radius: 8px;
     margin-bottom: 10px;
 }
+
+header p {
+    font-family: "Brush Script MT", cursive;
+    font-size: 32px;
+}
